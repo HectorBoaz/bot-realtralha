@@ -1,0 +1,14 @@
+{
+  "name": "bot-realtralha",
+  "version": "1.0.0",
+  "description": "Bot para gerar keys via Lovable API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5"
+  }
+}
